@@ -69,18 +69,6 @@ These skills follow the open Agent Skills standard. They also work with:
         └── patterns.md
 ```
 
-## How to Regenerate
-
-The original documentation sources are **not** included in this repository (see `.gitignore`). To regenerate the skills from scratch:
-
-1. Obtain the Maya 2024.2 `CommandsPython` HTML docs and place them at:
-   `Autodesk Maya 2024.2/CommandsPython/`
-
-2. Download the Houdini 20.5 core Python docs from `https://www.sidefx.com/docs/houdini20.5/hom/` and place them at:
-   `Houdini/20.5.278/docs/`
-
-3. Use the [book-to-skill](https://github.com/virgiliojr94/book-to-skill) tool to convert each source directory into the corresponding `skills/<slug>/` directory.
-
 ## License & Attribution
 
 - The skill files in this repository are generated transformations of official documentation for learning and technical reference purposes.

@@ -69,18 +69,6 @@ cp -r "skills/houdini-20-5-python-scripting" "$HOME/.config/opencode/skills/"
         └── patterns.md
 ```
 
-## 如何重新生成
-
-原始官方文档源文件**不**包含在本仓库中（见 `.gitignore`）。如需从头生成 skill：
-
-1. 获取 Maya 2024.2 `CommandsPython` HTML 文档，放置到：
-   `Autodesk Maya 2024.2/CommandsPython/`
-
-2. 从 `https://www.sidefx.com/docs/houdini20.5/hom/` 下载 Houdini 20.5 核心 Python 文档，放置到：
-   `Houdini/20.5.278/docs/`
-
-3. 使用 [book-to-skill](https://github.com/virgiliojr94/book-to-skill) 工具将每个源目录转换为对应的 `skills/<slug>/` 目录。
-
 ## 许可证与归属
 
 - 本仓库中的 skill 文件是对官方文档的生成式转换，仅用于学习与技术参考。
