@@ -1,84 +1,82 @@
 # DCC Python Skills
 
-A collection of [Agent Skills](https://github.com/agentskills/agentskills) for DCC (Digital Content Creation) tools, generated from official documentation.
+一组面向 DCC（Digital Content Creation）工具的 [Agent Skills](https://github.com/agentskills/agentskills)，从官方文档提取并整理，用于在 OpenCode、Claude Code、GitHub Copilot CLI 等支持 Agent Skills 的客户端中快速查询 Python 命令与脚本模式。
 
-## Included Skills
+> [English version →](./README.en.md)
 
-| Skill | Slug | Source | Description |
-|-------|------|--------|-------------|
-| Maya 2024 Python Commands | `maya-2024-python-commands` | Autodesk Maya 2024.2 `CommandsPython` docs | Reference for `maya.cmds` commands, flags, return values, and examples |
-| Houdini 20.5 Python Scripting | `houdini-20-5-python-scripting` | SideFX Houdini 20.5 `hom/` docs | Reference for the `hou` module, Python SOPs/COPs, viewer states, and scripting patterns |
+## 已包含的 Skills
 
-## How to Use
+| Skill | Slug | 来源 | 说明 |
+|-------|------|------|------|
+| Maya 2024 Python Commands | `maya-2024-python-commands` | Autodesk Maya 2024.2 `CommandsPython` 官方文档 | `maya.cmds` 命令、参数、返回值与示例速查 |
+| Houdini 20.5 Python Scripting | `houdini-20-5-python-scripting` | SideFX Houdini 20.5 `hom/` 官方文档 | `hou` 模块、Python SOP/COP、Viewer State 与脚本模式参考 |
 
-### Install into OpenCode
+## 安装到 OpenCode
 
-Copy the skill directories into your OpenCode skills folder:
+复制 skill 目录到 OpenCode skills 目录即可：
 
 ```bash
 # Windows
-xcopy /E /I /Y "Maya\2024\skill" "%USERPROFILE%\.config\opencode\skills\maya-2024-python-commands"
-xcopy /E /I /Y "Houdini\20.5.278\skill" "%USERPROFILE%\.config\opencode\skills\houdini-20-5-python-scripting"
+xcopy /E /I /Y "skills\maya-2024-python-commands" "%USERPROFILE%\.config\opencode\skills\maya-2024-python-commands"
+xcopy /E /I /Y "skills\houdini-20-5-python-scripting" "%USERPROFILE%\.config\opencode\skills\houdini-20-5-python-scripting"
 
 # macOS / Linux
-cp -r "Maya/2024/skill" "$HOME/.config/opencode/skills/maya-2024-python-commands"
-cp -r "Houdini/20.5.278/skill" "$HOME/.config/opencode/skills/houdini-20-5-python-scripting"
+cp -r "skills/maya-2024-python-commands" "$HOME/.config/opencode/skills/"
+cp -r "skills/houdini-20-5-python-scripting" "$HOME/.config/opencode/skills/"
 ```
 
-Then in any OpenCode session:
+安装后，在 OpenCode 会话中可直接使用：
 
-- `/maya-2024-python-commands` — load the Maya skill overview
-- `/maya-2024-python-commands ch22-modeling-polygons` — load a specific chapter
-- `/houdini-20-5-python-scripting` — load the Houdini skill overview
-- `/houdini-20-5-python-scripting ch16-hou-api-reference` — load the hou API reference
+- `/maya-2024-python-commands` — 加载 Maya skill 总览
+- `/maya-2024-python-commands ch22-modeling-polygons` — 加载建模多边形章节
+- `/houdini-20-5-python-scripting` — 加载 Houdini skill 总览
+- `/houdini-20-5-python-scripting ch16-hou-api-reference` — 加载 hou API 参考章节
 
-### For Other Agents
+## 其他 Agent 客户端
 
-These skills follow the open Agent Skills standard. They also work with:
+这些 skill 遵循开放的 Agent Skills 标准，也兼容：
 
 - Claude Code: `~/.claude/skills/`
-- GitHub Copilot CLI: `~/.copilot/skills/` or `~/.agents/skills/`
+- GitHub Copilot CLI: `~/.copilot/skills/` 或 `~/.agents/skills/`
 - Amp: `~/.config/agents/skills/`
 
-## Repository Structure
+## 仓库结构
 
 ```text
 .
 ├── .gitignore
 ├── README.md
-├── Maya/
-│   └── 2024/
-│       └── skill/                 # Maya 2024 Python commands skill
-│           ├── SKILL.md
-│           ├── chapters/
-│           ├── cheatsheet.md
-│           ├── glossary.md
-│           └── patterns.md
-└── Houdini/
-    └── 20.5.278/
-        └── skill/                 # Houdini 20.5 Python scripting skill
-            ├── SKILL.md
-            ├── chapters/
-            ├── cheatsheet.md
-            ├── glossary.md
-            └── patterns.md
+├── README.en.md
+└── skills/
+    ├── maya-2024-python-commands/    # Maya 2024 Python 命令 skill
+    │   ├── SKILL.md
+    │   ├── chapters/
+    │   ├── cheatsheet.md
+    │   ├── glossary.md
+    │   └── patterns.md
+    └── houdini-20-5-python-scripting/  # Houdini 20.5 Python 脚本 skill
+        ├── SKILL.md
+        ├── chapters/
+        ├── cheatsheet.md
+        ├── glossary.md
+        └── patterns.md
 ```
 
-## How to Regenerate
+## 如何重新生成
 
-The original documentation sources are **not** included in this repository (see `.gitignore`). To regenerate the skills from scratch:
+原始官方文档源文件**不**包含在本仓库中（见 `.gitignore`）。如需从头生成 skill：
 
-1. Obtain the Maya 2024.2 `CommandsPython` HTML docs and place them at:
+1. 获取 Maya 2024.2 `CommandsPython` HTML 文档，放置到：
    `Autodesk Maya 2024.2/CommandsPython/`
 
-2. Download the Houdini 20.5 core Python docs from `https://www.sidefx.com/docs/houdini20.5/hom/` and place them at:
+2. 从 `https://www.sidefx.com/docs/houdini20.5/hom/` 下载 Houdini 20.5 核心 Python 文档，放置到：
    `Houdini/20.5.278/docs/`
 
-3. Use the [book-to-skill](https://github.com/virgiliojr94/book-to-skill) tool to convert each source directory into the corresponding `skill/` directory.
+3. 使用 [book-to-skill](https://github.com/virgiliojr94/book-to-skill) 工具将每个源目录转换为对应的 `skills/<slug>/` 目录。
 
-## License & Attribution
+## 许可证与归属
 
-- The skill files in this repository are generated transformations of official documentation.
-- Maya is a trademark of Autodesk, Inc.
-- Houdini is a trademark of SideFX.
-- Respect the original vendors' terms of use when redistributing or regenerating from their documentation.
+- 本仓库中的 skill 文件是对官方文档的生成式转换，仅用于学习与技术参考。
+- Maya 是 Autodesk, Inc. 的商标。
+- Houdini 是 SideFX 的商标。
+- 重新分发或从官方文档重新生成时，请遵守原厂商的使用条款。
