@@ -2,6 +2,15 @@
 Autodesk Maya 2024.2/
 Houdini/20.5.278/docs/
 
+# UE Python API extraction artifacts
+ue_python_api_focused.json
+ue_*.log
+ue_*.py
+extract_ue_python_api.py
+generate_ue_skill.py
+ch*_count.py
+ue_api_stats*.txt
+
 # Temporary extraction working directories from book-to-skill
 tmp_book_skill_work*/
 tmp_book_skill_work_*/
