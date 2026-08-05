@@ -1,0 +1,23 @@
+# Original DCC documentation sources (not committed due to size and copyright)
+Autodesk Maya 2024.2/
+Houdini/20.5.278/docs/
+
+# Temporary extraction working directories from book-to-skill
+tmp_book_skill_work*/
+tmp_book_skill_work_*/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
