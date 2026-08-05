@@ -1,6 +1,10 @@
+<div align="center">
+
 # DCC Python Skills
 
 A collection of [Agent Skills](https://github.com/agentskills/agentskills) for DCC (Digital Content Creation) tools, extracted and organized from official documentation. Use them in OpenCode, Claude Code, GitHub Copilot CLI, or any Agent Skills-compatible client to quickly look up Python commands and scripting patterns.
+
+</div>
 
 > [中文版 →](./README.md)
 

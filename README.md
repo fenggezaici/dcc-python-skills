@@ -1,6 +1,10 @@
+<div align="center">
+
 # DCC Python Skills
 
 一组面向 DCC（Digital Content Creation）工具的 [Agent Skills](https://github.com/agentskills/agentskills)，从官方文档提取并整理，用于在 OpenCode、Claude Code、GitHub Copilot CLI 等支持 Agent Skills 的客户端中快速查询 Python 命令与脚本模式。
+
+</div>
 
 > [English version →](./README.en.md)
 
