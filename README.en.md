@@ -11,6 +11,12 @@ A collection of [Agent Skills](https://github.com/agentskills/agentskills) for D
 | Maya 2024 Python Commands | `maya-2024-python-commands` | Autodesk Maya 2024.2 `CommandsPython` docs | Quick reference for `maya.cmds` commands, flags, return values, and examples |
 | Houdini 20.5 Python Scripting | `houdini-20-5-python-scripting` | SideFX Houdini 20.5 `hom/` docs | Reference for the `hou` module, Python SOPs/COPs, viewer states, and scripting patterns |
 
+## Auto-activation (recommended)
+
+If you open this repository directly in OpenCode, the root [`AGENTS.md`](./AGENTS.md) tells OpenCode to **automatically load the relevant skill** whenever the conversation involves Houdini or Maya Python scripting, tools, plugins, digital assets, geometry processing, rendering, dynamics, UI, etc.
+
+So in most cases you don't need to type a slash command; OpenCode will consult the documented APIs here first.
+
 ## Install into OpenCode
 
 Copy the skill directories into your OpenCode skills folder:
@@ -44,6 +50,7 @@ These skills follow the open Agent Skills standard. They also work with:
 
 ```text
 .
+├── AGENTS.md
 ├── .gitignore
 ├── README.md
 ├── README.en.md

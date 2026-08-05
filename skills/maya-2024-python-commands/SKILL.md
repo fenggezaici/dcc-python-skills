@@ -1,6 +1,6 @@
 ---
 name: maya-2024-python-commands
-description: "Maya 2024.2 Python / cmds command reference. Use when writing Maya Python scripts, looking up command flags, return values, examples, or choosing the right command for modeling, animation, rendering, effects, UI, or system tasks."
+description: "Maya 2024.2 Python / maya.cmds command reference. Use automatically for any Maya Python scripting question, including writing plugins, tools, rigging, modeling, animation, rendering, effects, nCloth, nHair, fluids, paint effects, UI, MEL-to-Python conversion, or looking up maya.cmds commands, flags, return values, and examples."
 ---
 
 # Maya 2024 Python Commands

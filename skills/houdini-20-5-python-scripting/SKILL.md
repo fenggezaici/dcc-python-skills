@@ -1,6 +1,6 @@
 ---
 name: houdini-20-5-python-scripting
-description: "Houdini 20.5 Python scripting and HOM (Houdini Object Model) reference. Use when writing Houdini Python code, importing the hou module, creating Python SOPs/COPs, viewer states, shelf tools, or looking up hou API classes and functions."
+description: "Houdini 20.5 Python scripting and HOM (Houdini Object Model) reference. Use automatically for any Houdini Python programming question, including writing plugins, shelf tools, Python SOPs/COPs, viewer states, handles, digital assets (HDA), HDAs, Solaris, dynamics, geometry processing, parameter scripting, rendering, VEX interop, importing the hou module, or looking up hou API classes, methods, functions, and examples."
 ---
 
 # Houdini 20.5 Python Scripting

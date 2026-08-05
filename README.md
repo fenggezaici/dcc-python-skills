@@ -11,6 +11,12 @@
 | Maya 2024 Python Commands | `maya-2024-python-commands` | Autodesk Maya 2024.2 `CommandsPython` 官方文档 | `maya.cmds` 命令、参数、返回值与示例速查 |
 | Houdini 20.5 Python Scripting | `houdini-20-5-python-scripting` | SideFX Houdini 20.5 `hom/` 官方文档 | `hou` 模块、Python SOP/COP、Viewer State 与脚本模式参考 |
 
+## 自动激活（推荐）
+
+如果你是在 OpenCode 中直接打开本仓库，根目录下的 [`AGENTS.md`](./AGENTS.md) 会告诉 OpenCode：当对话涉及 Houdini 或 Maya Python 脚本、工具、插件、数字资产、几何处理、渲染、动力学、UI 等主题时，**自动加载对应的 skill**。
+
+也就是说，你通常不需要手动输入 slash 命令，只要问题明显相关，OpenCode 就会优先参考这里的文档。
+
 ## 安装到 OpenCode
 
 复制 skill 目录到 OpenCode skills 目录即可：
@@ -44,6 +50,7 @@ cp -r "skills/houdini-20-5-python-scripting" "$HOME/.config/opencode/skills/"
 
 ```text
 .
+├── AGENTS.md
 ├── .gitignore
 ├── README.md
 ├── README.en.md
