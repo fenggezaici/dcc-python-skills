@@ -13,6 +13,7 @@ A collection of [Agent Skills](https://github.com/agentskills/agentskills) for D
 | Skill | Slug | Source | Description |
 |-------|------|--------|-------------|
 | Maya 2024 Python Commands | `maya-2024-python-commands` | Autodesk Maya 2024.2 `CommandsPython` docs | Quick reference for `maya.cmds` commands, flags, return values, and examples |
+| Maya 2018 Python Commands | `maya-2018-python-commands` | Autodesk Maya 2024.2 docs filtered to Maya 2018 | Quick reference for `maya.cmds` commands, flags, return values, and examples (2018-compatible) |
 | Houdini 20.5 Python Scripting | `houdini-20-5-python-scripting` | SideFX Houdini 20.5 `hom/` docs | Reference for the `hou` module, Python SOPs/COPs, viewer states, and scripting patterns |
 | Unreal Engine 5.3 Python Scripting | `unreal-engine-5-3-python-scripting` | Local UE 5.3.2 `unreal` module reflected API | Reference for common UE5 Python editor scripting, tool development, and content automation |
 
@@ -29,19 +30,23 @@ Copy the skill directories into your OpenCode skills folder:
 ```bash
 # Windows
 xcopy /E /I /Y "skills\maya-2024-python-commands" "%USERPROFILE%\.config\opencode\skills\maya-2024-python-commands"
+xcopy /E /I /Y "skills\maya-2018-python-commands" "%USERPROFILE%\.config\opencode\skills\maya-2018-python-commands"
 xcopy /E /I /Y "skills\houdini-20-5-python-scripting" "%USERPROFILE%\.config\opencode\skills\houdini-20-5-python-scripting"
 xcopy /E /I /Y "skills\unreal-engine-5-3-python-scripting" "%USERPROFILE%\.config\opencode\skills\unreal-engine-5-3-python-scripting"
 
 # macOS / Linux
 cp -r "skills/maya-2024-python-commands" "$HOME/.config/opencode/skills/"
+cp -r "skills/maya-2018-python-commands" "$HOME/.config/opencode/skills/"
 cp -r "skills/houdini-20-5-python-scripting" "$HOME/.config/opencode/skills/"
 cp -r "skills/unreal-engine-5-3-python-scripting" "$HOME/.config/opencode/skills/"
 ```
 
 Then in any OpenCode session:
 
-- `/maya-2024-python-commands` — load the Maya skill overview
-- `/maya-2024-python-commands ch22-modeling-polygons` — load a specific chapter
+- `/maya-2024-python-commands` — load the Maya 2024 skill overview
+- `/maya-2024-python-commands ch22-modeling-polygons` — load a Maya 2024 chapter
+- `/maya-2018-python-commands` — load the Maya 2018 skill overview
+- `/maya-2018-python-commands ch22-modeling-polygons` — load a Maya 2018 chapter
 - `/houdini-20-5-python-scripting` — load the Houdini skill overview
 - `/houdini-20-5-python-scripting ch27-api-geometry` — load the geometry API reference chapter
 - `/unreal-engine-5-3-python-scripting` — load the UE5 skill overview
@@ -65,6 +70,12 @@ These skills follow the open Agent Skills standard. They also work with:
 ├── README.en.md
 └── skills/
     ├── maya-2024-python-commands/        # Maya 2024 Python commands skill
+    │   ├── SKILL.md
+    │   ├── chapters/
+    │   ├── cheatsheet.md
+    │   ├── glossary.md
+    │   └── patterns.md
+    ├── maya-2018-python-commands/        # Maya 2018 Python commands skill
     │   ├── SKILL.md
     │   ├── chapters/
     │   ├── cheatsheet.md
