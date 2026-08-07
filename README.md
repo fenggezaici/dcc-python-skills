@@ -13,6 +13,7 @@
 | Skill | Slug | 来源 | 说明 |
 |-------|------|------|------|
 | Maya 2024 Python Commands | `maya-2024-python-commands` | Autodesk Maya 2024.2 `CommandsPython` 官方文档 | `maya.cmds` 命令、参数、返回值与示例速查 |
+| Maya 2018 Python Commands | `maya-2018-python-commands` | Autodesk Maya 2024.2 官方文档过滤至 2018 版本 | `maya.cmds` 命令、参数、返回值与示例速查（2018 兼容版） |
 | Houdini 20.5 Python Scripting | `houdini-20-5-python-scripting` | SideFX Houdini 20.5 `hom/` 官方文档 | `hou` 模块、Python SOP/COP、Viewer State 与脚本模式参考 |
 | Unreal Engine 5.3 Python Scripting | `unreal-engine-5-3-python-scripting` | 本地 UE 5.3.2 `unreal` 模块反射 API | 常用 UE5 Python 编辑器脚本、工具开发、资产自动化参考 |
 
@@ -29,19 +30,23 @@
 ```bash
 # Windows
 xcopy /E /I /Y "skills\maya-2024-python-commands" "%USERPROFILE%\.config\opencode\skills\maya-2024-python-commands"
+xcopy /E /I /Y "skills\maya-2018-python-commands" "%USERPROFILE%\.config\opencode\skills\maya-2018-python-commands"
 xcopy /E /I /Y "skills\houdini-20-5-python-scripting" "%USERPROFILE%\.config\opencode\skills\houdini-20-5-python-scripting"
 xcopy /E /I /Y "skills\unreal-engine-5-3-python-scripting" "%USERPROFILE%\.config\opencode\skills\unreal-engine-5-3-python-scripting"
 
 # macOS / Linux
 cp -r "skills/maya-2024-python-commands" "$HOME/.config/opencode/skills/"
+cp -r "skills/maya-2018-python-commands" "$HOME/.config/opencode/skills/"
 cp -r "skills/houdini-20-5-python-scripting" "$HOME/.config/opencode/skills/"
 cp -r "skills/unreal-engine-5-3-python-scripting" "$HOME/.config/opencode/skills/"
 ```
 
 安装后，在 OpenCode 会话中可直接使用：
 
-- `/maya-2024-python-commands` — 加载 Maya skill 总览
-- `/maya-2024-python-commands ch22-modeling-polygons` — 加载建模多边形章节
+- `/maya-2024-python-commands` — 加载 Maya 2024 skill 总览
+- `/maya-2024-python-commands ch22-modeling-polygons` — 加载 Maya 2024 建模多边形章节
+- `/maya-2018-python-commands` — 加载 Maya 2018 skill 总览
+- `/maya-2018-python-commands ch22-modeling-polygons` — 加载 Maya 2018 建模多边形章节
 - `/houdini-20-5-python-scripting` — 加载 Houdini skill 总览
 - `/houdini-20-5-python-scripting ch27-api-geometry` — 加载 Geometry API 章节
 - `/unreal-engine-5-3-python-scripting` — 加载 UE5 skill 总览
@@ -65,6 +70,12 @@ cp -r "skills/unreal-engine-5-3-python-scripting" "$HOME/.config/opencode/skills
 ├── README.en.md
 └── skills/
     ├── maya-2024-python-commands/        # Maya 2024 Python 命令 skill
+    │   ├── SKILL.md
+    │   ├── chapters/
+    │   ├── cheatsheet.md
+    │   ├── glossary.md
+    │   └── patterns.md
+    ├── maya-2018-python-commands/        # Maya 2018 Python 命令 skill
     │   ├── SKILL.md
     │   ├── chapters/
     │   ├── cheatsheet.md
